@@ -1,0 +1,14 @@
+{
+  "eligible_distinct_url_transport_pairs": 68343,
+  "eligible_distinct_urls": 68242,
+  "eligible_hosts": 54113,
+  "eligible_pairs_declaring_required_headers": 5692,
+  "entries_not_explicitly_latest_active": 1536,
+  "excluded_invalid_url_declarations": 1,
+  "excluded_nonstandard_port_declarations": 31,
+  "excluded_query_declarations": 3027,
+  "excluded_template_or_whitespace_declarations": 582,
+  "latest_active_entries": 98618,
+  "registry_entries": 100154,
+  "remote_declarations": 73279
+}

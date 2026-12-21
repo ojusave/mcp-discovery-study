@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "validated_at": "2026-12-20T21:25:24.098239+00:00",
+  "observations": 300,
+  "registry_pages": 1002,
+  "registry_entries": 100154,
+  "unique_http_attempts": 803,
+  "independently_reclassified_probes": 598,
+  "minimum_observed_same_host_spacing_seconds": 1.0000348091125488,
+  "checks": [
+    "registry byte hashes and complete cursor chain",
+    "captured scanner source hash",
+    "resource metadata replay and exact resource comparison",
+    "frame reconstruction from registry",
+    "seeded sample independently reconstructed",
+    "300 distinct sampled hosts and complete observation coverage",
+    "all response-byte hashes and body caps",
+    "public-address and credential-free request constraints",
+    "independent JSON/SSE response reclassification",
+    "independent advertised capability recount from raw metadata",
+    "paired-response matrix recount",
+    "CSV/source equality",
+    "all package checksums"
+  ],
+  "limitation": "Validates retained observations and calculations; does not prove authentication enforcement, authorization correctness, tools exposure, or population representativeness."
+}

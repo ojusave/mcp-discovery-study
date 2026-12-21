@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "rows": 300,
+  "checks": "all anonymous-CSV aggregate counts, status totals, paired outcomes and capability counts"
+}

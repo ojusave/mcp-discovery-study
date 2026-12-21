@@ -1,0 +1,44 @@
+test_401_challenge (test_scanner.ContractTests.test_401_challenge) ... ok
+test_403_challenge (test_scanner.ContractTests.test_403_challenge) ... ok
+test_500_result_not_success (test_scanner.ContractTests.test_500_result_not_success) ... ok
+test_as_path_discovery_order (test_scanner.ContractTests.test_as_path_discovery_order) ... ok
+test_as_root_discovery (test_scanner.ContractTests.test_as_root_discovery) ... ok
+test_body_cap_and_sensitive_header_omission (test_scanner.ContractTests.test_body_cap_and_sensitive_header_omission) ... ok
+test_boolean_id_rejected (test_scanner.ContractTests.test_boolean_id_rejected) ... ok
+test_exact_resource_comparison_not_prefix (test_scanner.ContractTests.test_exact_resource_comparison_not_prefix) ... ok
+test_frame_filters_deduplicates_preserves_required_header (test_scanner.ContractTests.test_frame_filters_deduplicates_preserves_required_header) ... ok
+test_html_200_is_not_protocol_success (test_scanner.ContractTests.test_html_200_is_not_protocol_success) ... ok
+test_ipv4_is_preferred_when_both_families_resolve (test_scanner.ContractTests.test_ipv4_is_preferred_when_both_families_resolve) ... ok
+test_jsonrpc_error_200_is_not_protocol_success (test_scanner.ContractTests.test_jsonrpc_error_200_is_not_protocol_success) ... ok
+test_legacy_request_contract (test_scanner.ContractTests.test_legacy_request_contract) ... ok
+test_legacy_shape_not_modern (test_scanner.ContractTests.test_legacy_shape_not_modern) ... ok
+test_metadata_issuer_mismatch_rejected (test_scanner.ContractTests.test_metadata_issuer_mismatch_rejected) ... ok
+test_metadata_only_true_advertisement (test_scanner.ContractTests.test_metadata_only_true_advertisement) ... ok
+test_missing_capabilities_rejected (test_scanner.ContractTests.test_missing_capabilities_rejected) ... ok
+test_mixed_public_private_dns_is_blocked (test_scanner.ContractTests.test_mixed_public_private_dns_is_blocked) ... ok
+test_modern_request_header_body_contract (test_scanner.ContractTests.test_modern_request_header_body_contract) ... ok
+test_no_metadata_requests_without_challenge (test_scanner.ContractTests.test_no_metadata_requests_without_challenge) ... ok
+test_nonstring_version_rejected (test_scanner.ContractTests.test_nonstring_version_rejected) ... ok
+test_policy_all_exclusions (test_scanner.ContractTests.test_policy_all_exclusions) ... ok
+test_policy_public_https_shape (test_scanner.ContractTests.test_policy_public_https_shape) ... ok
+test_private_dns_is_blocked (test_scanner.ContractTests.test_private_dns_is_blocked) ... ok
+test_quoted_resource_metadata (test_scanner.ContractTests.test_quoted_resource_metadata) ... ok
+test_redirect_not_followed_or_success (test_scanner.ContractTests.test_redirect_not_followed_or_success) ... ok
+test_root_well_known_deduplicated (test_scanner.ContractTests.test_root_well_known_deduplicated) ... ok
+test_sample_unique_host_and_repeatable (test_scanner.ContractTests.test_sample_unique_host_and_repeatable) ... ok
+test_sampling_insufficient_frame_fails (test_scanner.ContractTests.test_sampling_insufficient_frame_fails) ... ok
+test_shared_metadata_fetched_once (test_scanner.ContractTests.test_shared_metadata_fetched_once) ... ok
+test_sse_does_not_claim_initialization (test_scanner.ContractTests.test_sse_does_not_claim_initialization) ... ok
+test_sse_notifications_ignored (test_scanner.ContractTests.test_sse_notifications_ignored) ... ok
+test_sse_rpc_multiline (test_scanner.ContractTests.test_sse_rpc_multiline) ... ok
+test_transport_error (test_scanner.ContractTests.test_transport_error) ... ok
+test_unquoted_resource_metadata (test_scanner.ContractTests.test_unquoted_resource_metadata) ... ok
+test_valid_legacy (test_scanner.ContractTests.test_valid_legacy) ... ok
+test_valid_modern (test_scanner.ContractTests.test_valid_modern) ... ok
+test_well_known_order (test_scanner.ContractTests.test_well_known_order) ... ok
+test_wrong_id_rejected (test_scanner.ContractTests.test_wrong_id_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 0.006s
+
+OK

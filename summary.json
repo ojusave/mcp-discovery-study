@@ -1,0 +1,152 @@
+{
+  "n": 300,
+  "transport_counts": {
+    "streamable-http": 298,
+    "sse": 2
+  },
+  "probes": {
+    "modern": {
+      "n": 298,
+      "classes": {
+        "http_auth_or_access_challenge": 95,
+        "jsonrpc_error": 78,
+        "other_http_2xx": 2,
+        "other_http_error": 53,
+        "redirect": 1,
+        "transport_error": 8,
+        "valid_discovery_result": 61
+      },
+      "http_statuses": {
+        "200": 134,
+        "308": 1,
+        "400": 42,
+        "401": 95,
+        "402": 1,
+        "404": 11,
+        "410": 1,
+        "429": 1,
+        "503": 3,
+        "530": 1,
+        "None": 8
+      }
+    },
+    "legacy": {
+      "n": 298,
+      "classes": {
+        "http_auth_or_access_challenge": 98,
+        "other_http_2xx": 1,
+        "other_http_error": 16,
+        "redirect": 1,
+        "transport_error": 8,
+        "valid_initialize_result": 174
+      },
+      "http_statuses": {
+        "200": 175,
+        "308": 1,
+        "400": 1,
+        "401": 98,
+        "402": 1,
+        "404": 7,
+        "410": 1,
+        "429": 1,
+        "500": 1,
+        "503": 3,
+        "530": 1,
+        "None": 8
+      }
+    },
+    "sse": {
+      "n": 2,
+      "classes": {
+        "http_auth_or_access_challenge": 1,
+        "sse_stream_opened": 1
+      },
+      "http_statuses": {
+        "200": 1,
+        "401": 1
+      }
+    }
+  },
+  "paired_response_matrix": [
+    {
+      "modern": "http_auth_or_access_challenge",
+      "legacy": "http_auth_or_access_challenge",
+      "n": 94
+    },
+    {
+      "modern": "http_auth_or_access_challenge",
+      "legacy": "valid_initialize_result",
+      "n": 1
+    },
+    {
+      "modern": "jsonrpc_error",
+      "legacy": "http_auth_or_access_challenge",
+      "n": 3
+    },
+    {
+      "modern": "jsonrpc_error",
+      "legacy": "valid_initialize_result",
+      "n": 75
+    },
+    {
+      "modern": "other_http_2xx",
+      "legacy": "other_http_2xx",
+      "n": 1
+    },
+    {
+      "modern": "other_http_2xx",
+      "legacy": "valid_initialize_result",
+      "n": 1
+    },
+    {
+      "modern": "other_http_error",
+      "legacy": "other_http_error",
+      "n": 16
+    },
+    {
+      "modern": "other_http_error",
+      "legacy": "valid_initialize_result",
+      "n": 37
+    },
+    {
+      "modern": "redirect",
+      "legacy": "redirect",
+      "n": 1
+    },
+    {
+      "modern": "transport_error",
+      "legacy": "transport_error",
+      "n": 8
+    },
+    {
+      "modern": "valid_discovery_result",
+      "legacy": "http_auth_or_access_challenge",
+      "n": 1
+    },
+    {
+      "modern": "valid_discovery_result",
+      "legacy": "valid_initialize_result",
+      "n": 60
+    }
+  ],
+  "endpoints_challenging_on_any_probe": 100,
+  "endpoints_with_401": 100,
+  "endpoints_with_403": 0,
+  "resource_documents_found": 94,
+  "resource_exact_matches": 88,
+  "issuer_matched_metadata_endpoints": 92,
+  "capabilities_among_matched_metadata": {
+    "denominator": 92,
+    "cimd": 36,
+    "dcr": 87,
+    "s256": 92
+  },
+  "metadata_registration_cross_tab": {
+    "both": 32,
+    "cimd_only": 4,
+    "dcr_only": 55,
+    "neither": 1
+  },
+  "required_header_declarations": 16,
+  "capped_probe_bodies": 0
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "modern_valid_result",
+    "count": 61,
+    "denominator": 298,
+    "percent": 20.4698,
+    "source_columns": [
+      "modern_class"
+    ],
+    "definition": "valid_discovery_result"
+  },
+  {
+    "id": "modern_http_2xx",
+    "count": 134,
+    "denominator": 298,
+    "percent": 44.9664,
+    "source_columns": [
+      "modern_status"
+    ],
+    "definition": "200 <= HTTP status < 300"
+  },
+  {
+    "id": "legacy_valid_result",
+    "count": 174,
+    "denominator": 298,
+    "percent": 58.3893,
+    "source_columns": [
+      "legacy_class"
+    ],
+    "definition": "valid_initialize_result"
+  },
+  {
+    "id": "legacy_http_2xx",
+    "count": 175,
+    "denominator": 298,
+    "percent": 58.7248,
+    "source_columns": [
+      "legacy_status"
+    ],
+    "definition": "200 <= HTTP status < 300"
+  },
+  {
+    "id": "both_valid",
+    "count": 60,
+    "denominator": 298,
+    "percent": 20.1342,
+    "source_columns": [
+      "modern_class",
+      "legacy_class"
+    ]
+  },
+  {
+    "id": "modern_only_valid",
+    "count": 1,
+    "denominator": 298,
+    "percent": 0.3356,
+    "source_columns": [
+      "modern_class",
+      "legacy_class"
+    ]
+  },
+  {
+    "id": "legacy_only_valid",
+    "count": 114,
+    "denominator": 298,
+    "percent": 38.255,
+    "source_columns": [
+      "modern_class",
+      "legacy_class"
+    ]
+  },
+  {
+    "id": "either_valid",
+    "count": 175,
+    "denominator": 298,
+    "percent": 58.7248,
+    "source_columns": [
+      "modern_class",
+      "legacy_class"
+    ]
+  }
+]
