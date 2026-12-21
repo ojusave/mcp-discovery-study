@@ -4,7 +4,7 @@ title: "HTTP 200 Isn\u2019t an MCP Result: A 300-Host Discovery Study"
 authors:
   - family-names: Save
     given-names: Ojus
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-20
 type: dataset
 license: CC-BY-4.0

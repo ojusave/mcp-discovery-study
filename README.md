@@ -11,7 +11,7 @@ Python 3.11 or later; no packages or credentials required. The first command che
 
 ## Contents
 
-- ARTICLE.md and article.html: complete article, including methods, results, limitations and AI-assistance disclosure.
+- ARTICLE.md and article.html: complete article, including results, scope and links to the full methods.
 - observations.csv: 300 de-identified endpoint feature rows; DATA_DICTIONARY.md defines each field and missing value.
 - summary.json, claims.json and TABLES.md: aggregates and explicit numerator/denominator records.
 - provenance.json and frame-counts.json: collection window, protocol revisions, sample seed and sampling-frame counts.
