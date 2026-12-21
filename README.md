@@ -2,6 +2,8 @@
 
 Read [the study](https://ojusave.github.io/mcp-discovery-study/) or ARTICLE.md. This repository contains the independent technical report, de-identified dataset and reproduction code.
 
+The report and dataset are archived on [Zenodo (version 1.0.1)](https://doi.org/10.5281/zenodo.25473527). Cite: Save, O. (2026). *HTTP 200 Isn’t an MCP Result: A 300-Host Discovery Study* (Version 1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25473527
+
 ## Reproduce the published results offline
 
     python3 reproduce.py

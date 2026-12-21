@@ -73,3 +73,5 @@ python3 -m unittest discover -p 'test_*.py' -v
 ```
 
 The article and collection workflow were prepared with AI agents. The included tests and replay checks document the validation performed.
+
+[Archived study and dataset on Zenodo](https://doi.org/10.5281/zenodo.25473527) · DOI: `10.5281/zenodo.25473527`
